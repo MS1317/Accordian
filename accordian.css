@@ -1,0 +1,138 @@
+body {
+    background-color: #111215 !important;
+    color: white !important;
+}
+.oppturtunities-section {
+    margin: 60px 0;
+}
+
+.oppturtunities-container {
+    margin: 0 auto;
+    padding: 0;
+}
+
+.oppturtunities-container .row {
+    padding: 15px;
+    column-gap: 10px;
+    row-gap: 10px;
+    justify-content: center;
+    margin: 0;
+
+    .col-md-3 {
+        height: fit-content;
+        background: #292424;
+        border-radius: 15px;
+        padding: 15px;
+        max-width: 292.5px
+    }
+
+    .col-md-8 {
+        padding: 0
+    }
+
+    .show {
+        height: unset
+    }
+
+    .btn.btn-primary {
+        min-width: 100%;
+        text-align: left;
+        background-color: transparent;
+        border-color: unset;
+        border: none;
+        border-bottom: 1px solid;
+        box-shadow: none !important;
+        margin-bottom: 10px
+    }
+
+    .job-info {
+        cursor: pointer;
+        position: relative;
+        padding: 10px 0;
+        font-size: 18px;
+        border-top-right-radius: 10px;
+        transition: all 1s;
+        background-color: #24242480;
+
+        &:after,
+        &:before {
+            content: " ";
+            width: 25px;
+            position: absolute;
+            transition: all 1s
+        }
+
+                &:before {
+            bottom: 1px;
+            left: -1px;
+            border-bottom: 1px solid white
+        }
+
+        &:hover {
+            background-image: linear-gradient(to right, #12c2e9, #c471ed, #f64f59);
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: inherit;
+            border-top-right-radius: 0;
+            border-bottom-left-radius: 0;
+            transition: all 1s;
+
+            &:before,
+            &:after {
+                width: 100%
+            }
+        }
+    }
+
+    .card:hover .job-info {
+        background-image: linear-gradient(to right, #12c2e9, #c471ed, #f64f59);
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        color: inherit;
+        transition: all 1s;
+
+        &:before,
+        &:after {
+            width: 100%
+        }
+    }
+
+    .card-body {
+        border: none;
+        padding: 0 1.25rem
+    }
+
+    .filter-title {
+        border-radius: unset;
+        padding: .375rem 0
+    }
+
+    .filter-item {
+        font-size: 14px;
+        column-gap: 10px;
+        margin-bottom: 10px;
+
+        .filter-label {
+            margin: unset
+        }
+    }
+
+    .card-header {
+        padding: 0 10px;
+        min-height: unset
+    }
+
+    .job-desc {
+        max-height: 191px;
+        overflow-y: auto
+    }
+
+    .fade.modal.show {
+        padding: 0 !important
+    }
+}
+
+.card{
+    border: 1px solid rgb(255 255 255 / 13%) !important;
+    background-color: #14141400 !important;
+}
